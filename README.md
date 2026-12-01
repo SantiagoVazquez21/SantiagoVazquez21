@@ -70,12 +70,28 @@
     </td>
   </tr>
   <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/SantiagoVazquez21/discpunt">
+        <strong>Discpunt</strong>
+      </a><br/>
+      <sub>App móvil para puntuar las canciones de tus discos, con API en capas y promedio por disco</sub><br/>
+      <sub><code>React Native</code> <code>Expo</code> <code>Express</code> <code>Supabase</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/SantiagoVazquez21/PeluqueriaCanina">
+        <strong>Peluquería Canina</strong>
+      </a><br/>
+      <sub>Gestión de mascotas y dueños en capas, con persistencia JPA</sub><br/>
+      <sub><code>Java</code> <code>Swing</code> <code>JPA</code> <code>MySQL</code></sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" colspan="2">
       <a href="https://github.com/SantiagoVazquez21/PracticaJavaJunior">
         <strong>Práctica de Java — Fundamentos y POO</strong>
       </a><br/>
-      <sub>34 proyectos: herencia, interfaces, clases abstractas, colecciones e interfaces con Swing</sub><br/>
-      <sub><code>Java</code> <code>Swing</code> <code>NetBeans</code></sub>
+      <sub>46 proyectos: POO, colecciones, genéricos, excepciones, hilos, Swing y Maven</sub><br/>
+      <sub><code>Java</code> <code>Swing</code> <code>Maven</code></sub>
     </td>
   </tr>
 </table>
